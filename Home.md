@@ -1,4 +1,4 @@
-Welcome to the laravel_rest_backend wiki!
+# Welcome to the laravel_rest_backend wiki!
 
 The payload for register api(/api/register):
 
